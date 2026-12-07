@@ -1,0 +1,16 @@
+[
+{
+  "modid": "worldgen_mixins",
+  "name": "Worldgen Mixins",
+  "description": "Performance and bug fixes specifically focused on RLCraft 2.9.3 world generation and vanilla. Each fix can be toggled off in the config",
+  "version": "${version}",
+  "mcversion": "${mcversion}",
+  "url": "",
+  "updateUrl": "",
+  "authorList": ["Dreu"],
+  "credits": "",
+  "logoFile": "",
+  "screenshots": [],
+  "dependencies": []
+}
+]
