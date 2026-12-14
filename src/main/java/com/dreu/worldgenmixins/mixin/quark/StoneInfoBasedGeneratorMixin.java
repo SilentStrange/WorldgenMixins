@@ -16,7 +16,7 @@ import java.util.function.Consumer;
 import java.util.function.Supplier;
 
 @SuppressWarnings("unused")
-@Mixin(value = StoneInfoBasedGenerator.class, remap = false)
+@Mixin(value = StoneInfoBasedGenerator.class, remap = false, priority = 1001)
 public abstract class StoneInfoBasedGeneratorMixin extends MultiChunkFeatureGenerator {
   @Shadow
   @Final

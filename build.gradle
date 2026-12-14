@@ -10,7 +10,7 @@ buildscript {
 
 apply plugin: 'net.minecraftforge.gradle'
 
-version = '1.0.3'
+version = '1.0.4'
 group = 'com.dreu.worldgenmixins'
 archivesBaseName = 'worldgen_mixins-1.12.2'
 
@@ -67,7 +67,8 @@ jar {
             "Implementation-Timestamp": new Date().format("yyyy-MM-dd'T'HH:mm:ssZ"),
             "FMLCorePlugin": "com.dreu.worldgenmixins.coremod.WorldgenMixinsPlugin",
             "FMLCorePluginContainsFMLMod": "true",
-            "ForceLoadAsMod": "true"
+            "ForceLoadAsMod": "true",
+            "TweakClass": "org.spongepowered.asm.launch.MixinTweaker"
         ])
     }
 }

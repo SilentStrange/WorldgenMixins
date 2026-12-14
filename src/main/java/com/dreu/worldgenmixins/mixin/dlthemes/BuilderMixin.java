@@ -8,7 +8,7 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Redirect;
 
 @SuppressWarnings("unused")
-@Mixin(value = Builder.class, remap = false)
+@Mixin(value = Builder.class, remap = false, priority = 1001)
 public abstract class BuilderMixin {
   @Redirect(
       method = "buildDungeonChunk",

@@ -2,6 +2,8 @@
 
 This is a Minecraft mod specifically designed to improve World Generation in RLCraft 2.9.3. But It can also be used Standalone with optional and automatic compatibility for the mods with improvements
 
+Requires FermiumBooter
+
 ### Better Caves
 - Improves memory use and performance of Better Caves generation. Caves generate the same
 
@@ -12,8 +14,12 @@ This is a Minecraft mod specifically designed to improve World Generation in RLC
 - Improves Doomlike Dungeon generation by checking the Dungeon layout first and skipping most of the Chunk Biome checks. Dungeons generate the same
 - Prevents Doomlike Dungeons from erroring when attempting to spawn dungeons with no Theme, this stopped other Dungeons from generating in that chunk
 
+### Phosphor
+- Fixes a startup crash when Phosphor is used with FermiumBooter, which includes RLCraft. Safe to use alongside Phosphor Crash Fix
+
 ### Quark
 - Improves cluster generation performance by only checking blocks within the sphere radius of center, rather than the entire oversized cube that was being checked. Clusters generate the same
+- Improves underground biome generation performance by only checking blocks within the biome's radius. Biomes generate the same
 
 ### Recurrent Complex
 - Overhauls Recurrent Complex Maze generation to greatly improve performance and generation consistency. Structures generate in the same position, but maze layout will change

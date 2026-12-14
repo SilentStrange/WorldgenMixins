@@ -29,7 +29,7 @@ public class WorldgenMixinsPlugin implements IFMLLoadingPlugin {
 
   @Override
   public String[] getASMTransformerClass() {
-    return new String[0];
+    return new String[]{"com.dreu.worldgenmixins.coremod.PhosphorSliceTransformer"};
   }
 
   @Override

@@ -10,7 +10,7 @@ import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Overwrite;
 
 @SuppressWarnings("unused")
-@Mixin(value = MapGenBetterMineshaft.class, remap = false)
+@Mixin(value = MapGenBetterMineshaft.class, remap = false, priority = 999)
 public abstract class MapGenBetterMineshaftMixin extends MapGenMineshaft {
   @Overwrite
   protected boolean canSpawnStructureAtCoords(int chunkX, int chunkZ) {

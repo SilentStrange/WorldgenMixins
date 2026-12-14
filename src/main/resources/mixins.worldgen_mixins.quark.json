@@ -3,5 +3,5 @@
   "minVersion": "0.8",
   "package": "com.dreu.worldgenmixins.mixin.quark",
   "compatibilityLevel": "JAVA_8",
-  "mixins": ["StoneInfoBasedGeneratorMixin"]
+  "mixins": ["StoneInfoBasedGeneratorMixin", "UndergroundBiomeGeneratorMixin"]
 }
