@@ -15,6 +15,6 @@ public abstract class MapGenStructureMixin {
   private static int searchWithinLimit(int rings, World world, MapGenStructure structure, BlockPos pos, int spacing, int separation, int salt, boolean triangular, int originalRings, boolean findUnexplored) {
     Integer limit = StructureSearchLimit.BLOCKS.get();
     if (limit == null || findUnexplored) return rings;
-    return Math.min(rings, limit <= 8 ? 0 : (limit - 8 + 16 * spacing - 1) / (16 * spacing));
+    return Math.min(rings, (limit - 9 + 16 * spacing) / (16 * spacing));
   }
 }

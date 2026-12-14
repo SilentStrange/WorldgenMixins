@@ -59,7 +59,7 @@ public abstract class NoiseTupleMixin {
     NoiseTupleMixin mixin = (NoiseTupleMixin) (Object) result;
     if (mixin.values.length < length) mixin.values = new double[length];
     for (int i = 0; i < length; i++)
-      mixin.values[i] = values[i] * (double) magnitude;
+      mixin.values[i] = values[i] * magnitude;
     mixin.length = length;
     return result;
   }

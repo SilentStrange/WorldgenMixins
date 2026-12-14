@@ -31,7 +31,7 @@ public abstract class StoneInfoBasedGeneratorMixin extends MultiChunkFeatureGene
   )
   private void insideCluster(StoneInfoBasedGenerator generator, int chunkX, int chunkZ, int minY, int maxY, Consumer<BlockPos> func, BlockPos src, Random random, int partX, int partZ, World world) {
     int size = infoSupplier.get().clusterSize;
-    double limit = (double) (size * size);
+    double limit = size * size;
     forEachChunkBlock(chunkX, chunkZ, Math.max(minY, src.getY() - size), Math.min(maxY, src.getY() + size + 1), pos -> {
       if (pos.distanceSq(src) < limit) func.accept(pos);
     });

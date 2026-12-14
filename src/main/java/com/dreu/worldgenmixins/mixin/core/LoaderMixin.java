@@ -27,8 +27,7 @@ public abstract class LoaderMixin {
           value = "INVOKE",
           target = "Lnet/minecraftforge/fml/common/LoadController;transition(Lnet/minecraftforge/fml/common/LoaderState;Z)V",
           ordinal = 1
-      ),
-      remap = false
+      )
   )
   private void onLoadMods(List<String> injectedModContainers, CallbackInfo ci) {
     LateModuleLoader.register(mods, modClassLoader);

@@ -15,7 +15,7 @@ public class WorldgenMixinsConfig {
   @Config.RequiresMcRestart
   public static boolean bettermineshafts_spawn_check = true;
 
-  @Config.Comment("Improves cluster generation performance by only checking blocks within the sphere radius of center, rather than the entire oversized cube that was being checked. Clusters generate the same")
+  @Config.Comment("Improves cluster generation performance by only checking blocks within the sphere radius of center, rather than the entire oversized cube that was being checked. Clusters generate the same. Improves underground biome generation performance by only checking blocks within the biome's radius. Biomes generate the same")
   @Config.RequiresMcRestart
   public static boolean quark_stone_clusters = true;
 

@@ -44,7 +44,7 @@ public abstract class TransformerRuinsMixin {
           IvMutableBlockPos.add(context.transform.applyOn(source, dest, size), lower);
           if (state.getMaterial() == Material.AIR || transformer.transformer.skipGeneration(transformer.instanceData, context, dest, state, worldData, source)) continue;
           double stability = getStability(worldData, source), decay = getDecay(instanceData, source, state);
-          if (!(stability < decay) && stability * stability * stability * stability < decay) instanceData.fallingBlocks.add(source.toImmutable());
+          if (stability >= decay && stability * stability * stability * stability < decay) instanceData.fallingBlocks.add(source.toImmutable());
           else standing[i] = (byte) (state.getBlock() == RCBlocks.genericSolid && state.getValue(BlockGenericSolid.TYPE) == 0 ? 2 : 1);
         }
     int[] group = new int[standing.length];

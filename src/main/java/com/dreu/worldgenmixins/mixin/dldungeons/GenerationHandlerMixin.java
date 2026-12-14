@@ -13,11 +13,12 @@ import java.util.Random;
 @SuppressWarnings("unused")
 @Mixin(value = GenerationHandler.class, remap = false)
 public abstract class GenerationHandlerMixin {
-  @Shadow private static int factor;
+  @Shadow
+  private static int factor;
 
   @Inject(method = "isDungeonCenter", at = @At("HEAD"), cancellable = true)
   private void checkGridFirst(World world, long seed, int chunkX, int chunkZ, int dim, CallbackInfoReturnable<Boolean> cir) {
-    Random random = new Random(seed + (long) dim + 2027L * (long) (chunkX / factor) + 1987L * (long) (chunkZ / factor));
+    Random random = new Random(seed + dim + 2027L * (chunkX / factor) + 1987L * (chunkZ / factor));
     if ((chunkX + random.nextInt()) % factor != 0 || (chunkZ + random.nextInt()) % factor != 0) cir.setReturnValue(false);
   }
 }

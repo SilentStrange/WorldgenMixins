@@ -250,7 +250,7 @@ public class MazeLayout<M extends WeightedMazeComponent<C>, C> {
     return at(cell, offset);
   }
 
-  static MazePassage key(MazePassage passage) {
+  private static MazePassage key(MazePassage passage) {
     int[] a = passage.getSource().getCoordinates(), b = passage.getDest().getCoordinates();
     for (int k = 0; k < a.length; k++) if (a[k] != b[k]) return a[k] < b[k] ? passage : passage.inverse();
     return passage;

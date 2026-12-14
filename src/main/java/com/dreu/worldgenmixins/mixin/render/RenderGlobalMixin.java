@@ -8,6 +8,7 @@ import net.minecraft.entity.Entity;
 import net.minecraft.util.math.BlockPos;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Shadow;
+import org.spongepowered.asm.mixin.Unique;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.ModifyVariable;
 import org.spongepowered.asm.mixin.injection.Redirect;
@@ -25,11 +26,11 @@ public abstract class RenderGlobalMixin {
           target = "Lnet/minecraft/client/renderer/chunk/RenderChunk;func_178569_m()Z"
       )
   )
-  private boolean rebuildWhenNeighboursLoaded(RenderChunk renderChunk) {
+  private boolean rebuildWhenNeighborsLoaded(RenderChunk renderChunk) {
     if (!renderChunk.needsUpdate()) return false;
     Entity player = Minecraft.getMinecraft().player;
     BlockPos pos = renderChunk.getPosition();
-    if (player == null || pos.add(8, 8, 8).distanceSq(new BlockPos(player)) <= 576.0D) return true;
+    if (player == null || pos.add(8, 8, 8).distanceSq(new BlockPos(player)) <= 576) return true;
     int chunkX = pos.getX() >> 4;
     int chunkZ = pos.getZ() >> 4;
     return loaded(chunkX - 1, chunkZ) && loaded(chunkX + 1, chunkZ) && loaded(chunkX, chunkZ - 1) && loaded(chunkX, chunkZ + 1);
@@ -40,6 +41,7 @@ public abstract class RenderGlobalMixin {
     return Math.max(finishTimeNano, System.nanoTime() + 2_000_000L);
   }
 
+  @Unique
   private boolean loaded(int chunkX, int chunkZ) {
     return !field_72769_h.getChunkFromChunkCoords(chunkX, chunkZ).isEmpty();
   }

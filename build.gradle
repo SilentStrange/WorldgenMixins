@@ -10,7 +10,7 @@ buildscript {
 
 apply plugin: 'net.minecraftforge.gradle'
 
-version = '1.0.4'
+version = '1.0.5'
 group = 'com.dreu.worldgenmixins'
 archivesBaseName = 'worldgen_mixins-1.12.2'
 

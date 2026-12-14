@@ -1,5 +1,5 @@
 package com.dreu.worldgenmixins.util;
 
 public class StructureSearchLimit {
-  public static final Scoped<Integer> BLOCKS = new Scoped<>();
+  public static final ThreadLocal<Integer> BLOCKS = new ThreadLocal<>();
 }

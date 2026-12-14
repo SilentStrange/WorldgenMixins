@@ -14,7 +14,7 @@ import org.spongepowered.asm.mixin.Overwrite;
 public abstract class MapGenBetterMineshaftMixin extends MapGenMineshaft {
   @Overwrite
   protected boolean canSpawnStructureAtCoords(int chunkX, int chunkZ) {
-    if (!(rand.nextDouble() < Configuration.mineshaftSpawnRate)) return false;
+    if (rand.nextDouble() >= Configuration.mineshaftSpawnRate) return false;
     Biome biome = world.getBiome(new BlockPos((chunkX << 4) + 8, 64, (chunkZ << 4) + 8));
     return !BiomeDictionary.hasType(biome, BiomeDictionary.Type.OCEAN) && !BiomeDictionary.hasType(biome, BiomeDictionary.Type.BEACH);
   }

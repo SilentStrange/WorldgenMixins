@@ -74,5 +74,4 @@ public class LateModuleLoader {
       throw new RuntimeException("Worldgen Mixins could not register its mixins", e);
     }
   }
-
 }

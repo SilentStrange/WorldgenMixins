@@ -21,9 +21,16 @@ import java.util.TreeSet;
 @SuppressWarnings("unused")
 @Mixin(value = WorldServer.class, remap = false)
 public abstract class WorldServerMixin {
-  @Shadow @Final private Set<NextTickListEntry> field_73064_N;
-  @Shadow @Final @Mutable private TreeSet<NextTickListEntry> field_73065_O;
-  @Shadow @Final private List<NextTickListEntry> field_94579_S;
+  @Shadow
+  @Final
+  private Set<NextTickListEntry> field_73064_N;
+  @Shadow
+  @Final
+  @Mutable
+  private TreeSet<NextTickListEntry> field_73065_O;
+  @Shadow
+  @Final
+  private List<NextTickListEntry> field_94579_S;
 
   @Inject(method = "<init>", at = @At("RETURN"))
   private void indexPendingTicks(CallbackInfo ci) {

@@ -3,5 +3,5 @@
   "minVersion": "0.8",
   "package": "com.dreu.worldgenmixins.mixin.roguelike",
   "compatibilityLevel": "JAVA_8",
-  "mixins": ["DungeonMixin"]
+  "mixins": ["WorldEditor1_12Mixin"]
 }
